@@ -14,6 +14,7 @@ This file records where each skill comes from.
 | `raise-pr` | Written for this project | MIT, see [LICENSE](LICENSE) |
 | `pr-screenshots` | Written for this project | MIT, see [LICENSE](LICENSE) |
 | `visual-reviewer` | Written for this project | MIT, see [LICENSE](LICENSE) |
+| `user-guide` | Written for this project | MIT, see [LICENSE](LICENSE) |
 | `frappe-implementer`, `frappe-reviewer`, `frappe-tester` (agents) | Written for this project | MIT, see [LICENSE](LICENSE) |
 
 The full license text of the copied work is in
